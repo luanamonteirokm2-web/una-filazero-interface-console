@@ -1,0 +1,14 @@
+C:\Users\user\Documents\FilaZeroConsole\bin\Debug\net10.0\FilaZeroConsole.exe
+C:\Users\user\Documents\FilaZeroConsole\bin\Debug\net10.0\FilaZeroConsole.deps.json
+C:\Users\user\Documents\FilaZeroConsole\bin\Debug\net10.0\FilaZeroConsole.runtimeconfig.json
+C:\Users\user\Documents\FilaZeroConsole\bin\Debug\net10.0\FilaZeroConsole.dll
+C:\Users\user\Documents\FilaZeroConsole\bin\Debug\net10.0\FilaZeroConsole.pdb
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.AssemblyInfoInputs.cache
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.AssemblyInfo.cs
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.dll
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\refint\FilaZeroConsole.dll
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.pdb
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\FilaZeroConsole.genruntimeconfig.cache
+C:\Users\user\Documents\FilaZeroConsole\obj\Debug\net10.0\ref\FilaZeroConsole.dll
